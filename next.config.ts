@@ -11,9 +11,6 @@ const nextConfig: NextConfig = {
     // Photos are shrunk in the browser first, so 5 MB is plenty.
     serverActions: { bodySizeLimit: "5mb" },
   },
-  turbopack: {
-    rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } },
-  },
 };
 
 export default nextConfig;
