@@ -27,7 +27,7 @@ export default async function CarsPage({ searchParams }: { searchParams: Promise
           <Filters key={"f" + id} f={f} makes={cars.map((c) => c.make)} year={new Date().getFullYear() + 1} />
           {cars.length ? (
             <div>
-              <CarGrid key={"c" + id} cars={cars.slice(0, show)} contact={{ whatsapp: settings.whatsapp, base }} narrow />
+              <CarGrid key={"c" + id} cars={cars.slice(0, show)} contact={{ whatsapp: settings.whatsapp, base }} columns={3} />
               {cars.length > show && (
                 <div className="mt-8 grid justify-items-center gap-3">
                   <p className="text-slate">Showing {show} of {cars.length}</p>

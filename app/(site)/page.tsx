@@ -58,9 +58,9 @@ export default async function Home() {
         <div className="shell py-14 lg:py-20">
           <div className="mb-7 flex flex-wrap items-baseline justify-between gap-3">
             <h2 id="latest" className="wide text-3xl lg:text-4xl">Latest cars</h2>
-            {cars.length > 6 && <Link href="/cars" className="font-semibold underline underline-offset-4">See all {cars.length} cars</Link>}
+            {cars.length > 9 && <Link href="/cars" className="font-semibold underline underline-offset-4">See all {cars.length} cars</Link>}
           </div>
-          {cars.length ? <CarGrid cars={cars.slice(0, 6)} contact={{ whatsapp: s.whatsapp, base }} /> : <p className="text-lg">New cars are on the way. Tell us what you want below and we&apos;ll contact you.</p>}
+          {cars.length ? <CarGrid cars={cars.slice(0, 9)} contact={{ whatsapp: s.whatsapp, base }} /> : <p className="text-lg">New cars are on the way. Tell us what you want below and we&apos;ll contact you.</p>}
         </div>
       </section>
 
