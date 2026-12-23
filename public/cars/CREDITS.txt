@@ -1,0 +1,7 @@
+The sample car pictures were rendered from "Car Concept", a 3D model in the
+Khronos glTF Sample Assets, used under CC BY 4.0 with changed colours and
+lighting and with logos removed.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+https://creativecommons.org/licenses/by/4.0/
+They only appear until Supabase is connected. You can delete this folder's
+sample pictures once your own cars are live.

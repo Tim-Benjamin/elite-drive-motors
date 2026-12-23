@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* The whole palette lives here. Change a value and the site follows. */
+@theme {
+  --color-ink: #06141b;
+  --color-deep: #11212d;
+  --color-steel: #253745;
+  --color-slate: #4a5c6a;
+  --color-mist: #b9c6cc;
+  --color-edge: #b9c3c8;
+  --color-line: #dce4e8;
+  --color-fog: #edf1f3;
+  --color-night: #020a0f; /* behind the hero photos */
+  --color-blue: #0a5fe8; /* from the logo: main buttons only */
+  --color-alert: #b3261e; /* errors and delete buttons only */
+  --font-sans: "Archivo Variable", system-ui, sans-serif;
+}
+
+html { background: #fff; color: var(--color-ink); font-family: var(--font-sans); }
+body { min-height: 100dvh; -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--color-steel); color: #fff; }
+:focus-visible { outline: 3px solid #2f7bff; outline-offset: 3px; }
+button, select, summary, label[for] { cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.55; }
+
+@layer components {
+  /* Wide lettering, a match for the logo */
+  .wide { font-stretch: 121%; font-weight: 720; letter-spacing: -0.027em; line-height: 1.08; text-wrap: balance; }
+  .shell { width: 100%; max-width: 90rem; margin-inline: auto; padding-inline: clamp(1rem, 5vw, 4.5rem); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.1rem; padding: 0 1.4rem; border-radius: 0.5rem; font-weight: 650; white-space: nowrap; transition: background-color 0.2s, border-color 0.2s, transform 0.2s; }
+  .btn:active { transform: scale(0.97); }
+  .btn-blue { background: var(--color-blue); color: #fff; }
+  .btn-blue:hover { background: #084ec0; }
+  .btn-ink { background: var(--color-ink); color: #fff; }
+  .btn-ink:hover { background: var(--color-steel); }
+  .btn-line { border: 1.5px solid var(--color-edge); background: #fff; color: var(--color-ink); }
+  .btn-line:hover { border-color: var(--color-ink); }
+  .btn-glass { background: rgb(255 255 255 / 0.14); color: #fff; }
+  .btn-glass:hover { background: rgb(255 255 255 / 0.24); }
+
+  .field { display: grid; gap: 0.4rem; font-size: 0.9rem; font-weight: 600; min-width: 0; }
+  .input { width: 100%; min-width: 0; min-height: 3.1rem; padding: 0.6rem 0.9rem; border-radius: 0.5rem; background: #fff; color: var(--color-ink); border: 1.5px solid var(--color-edge); font-size: 1rem; font-weight: 450; }
+  .input::placeholder { color: #5d6d78; }
+  .input:focus { outline: 3px solid rgb(47 123 255 / 0.3); outline-offset: 0; border-color: var(--color-blue); }
+  select.input { appearance: none; padding-right: 2.2rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%234A5C6A' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.9rem center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
